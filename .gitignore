@@ -1,0 +1,67 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_export_environment.sh
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+.cache/
+.gradle/
+
+# VS Code
+.vscode/
+.history/
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+*.keystore
+*.jks
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner.xcworkspace/
+*.xcuserstate
+*.xcworkspace
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+
+# Web
+web/.dart_tool/
+
+# Linux
+linux/flutter/
+linux/CMakeFiles/
+linux/Makefile
+linux/cmake_install.cmake
+linux/.vs/
+
+# Windows
+windows/flutter/
+windows/CMakeFiles/
+windows/Makefile
+windows/cmake_install.cmake
+
+# macOS
+macos/Flutter/
+macos/Pods/
+macos/.symlinks/
+macos/Flutter/ephemeral/
+
+# Other OS files
+.DS_Store
+Thumbs.db
